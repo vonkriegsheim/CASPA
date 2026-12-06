@@ -3,6 +3,9 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24058602.svg)](https://doi.org/10.5281/zenodo.24058602)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+Developed in the [von Kriegsheim Lab](https://multiomics.co.uk) at the Institute of Genetics and
+Cancer, University of Edinburgh.
+
 Standalone Snakemake pipeline for single-cell proteomics analysis. Takes a
 pre-exported protein-group matrix (DIA-NN, FragPipe) **or** a raw Spectronaut
 long-format TSV. No bulk pipeline dependency.
